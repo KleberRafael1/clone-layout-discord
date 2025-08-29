@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discord — Clone Responsivo (DIO)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.svg" alt="Logo" aria-hidden="true" />
+        <span class="brand-text">Discord</span>
+      </a>
+
+      <!-- Mobile menu toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu" />
+      <label class="hamburger" for="nav-toggle" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#hero">Download</a></li>
+          <li><a href="#features">Funcionalidades</a></li>
+          <li><a href="#communities">Comunidades</a></li>
+          <li><a href="#secure">Segurança</a></li>
+          <li><a href="#cta">Suporte</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-light small-only-hidden" href="#" aria-label="Abrir app no navegador">Abrir no navegador</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Imagine um lugar…</h1>
+        <p>…onde você pode pertencer a um clube escolar, um grupo de gamers, uma comunidade global. Onde apenas você e alguns amigos podem passar o tempo juntos. Um lugar que torna fácil conversar todos os dias e se reunir com mais frequência.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#">⇩ Baixar para Windows</a>
+          <a class="btn btn-dark" href="#">Abrir Discord no navegador</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <!-- coloque sua arte/ilustração aqui -->
+        <img src="assets/hero-illustration.png" alt="Ilustração de comunidades em canais" />
+      </div>
+    </div>
+    <div class="wave wave-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- Features 1 -->
+  <section id="features" class="feature section">
+    <div class="container feature-grid">
+      <div class="feature-art">
+        <img src="assets/feature-voice.png" alt="Canais de voz e texto" />
+      </div>
+      <div class="feature-copy">
+        <h2>Crie canais organizados</h2>
+        <p>Organize conversas por tópicos para seus projetos, hobbies e squads. Sem bagunça, todo mundo encontra o que precisa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features 2 (invertida) -->
+  <section id="communities" class="feature section alt">
+    <div class="container feature-grid">
+      <div class="feature-copy">
+        <h2>Comunidades que respiram</h2>
+        <p>Ferramentas de moderação, cargos e permissões para você construir um espaço seguro, acolhedor e do seu jeito.</p>
+      </div>
+      <div class="feature-art">
+        <img src="assets/feature-community.png" alt="Comunidades com cargos e moderação" />
+      </div>
+    </div>
+    <div class="wave wave-top" aria-hidden="true"></div>
+  </section>
+
+  <!-- Features 3 -->
+  <section id="secure" class="feature section">
+    <div class="container feature-grid">
+      <div class="feature-art">
+        <img src="assets/feature-video.png" alt="Chamada de vídeo e compartilhamento de tela" />
+      </div>
+      <div class="feature-copy">
+        <h2>Converse como quiser</h2>
+        <p>Texto, voz ou vídeo. Compartilhe sua tela, assista junto e esteja sempre perto do seu time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section id="cta" class="cta section">
+    <div class="container cta-inner">
+      <h2>Pronto para começar sua comunidade?</h2>
+      <p>Baixe o app e junte-se a milhões de servidores no mundo todo — do estudo ao entretenimento.</p>
+      <a class="btn btn-blurple" href="#">⇩ Baixar para Windows</a>
+      <small class="muted">Disponível em Windows, macOS, Linux, iOS e Android</small>
+    </div>
+    <div class="wave wave-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#">
+          <img src="assets/logo.svg" alt="" aria-hidden="true" />
+          <span class="brand-text">Discord</span>
+        </a>
+        <p class="muted">Faça parte. Construa do seu jeito.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3>Produto</h3>
+          <ul>
+            <li><a href="#">Baixar</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Apps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Empresa</h3>
+          <ul>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Newsroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Recursos</h3>
+          <ul>
+            <li><a href="#">Suporte</a></li>
+            <li><a href="#">Segurança</a></li>
+            <li><a href="#">Guias</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Políticas</h3>
+          <ul>
+            <li><a href="#">Termos</a></li>
+            <li><a href="#">Privacidade</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container spread">
+        <span class="muted">© 2025 Discord — Clone educacional (DIO)</span>
+        <a class="btn btn-blurple btn-sm" href="#">Abrir no navegador</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
